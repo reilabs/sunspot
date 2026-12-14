@@ -6,6 +6,12 @@
 
 ## Security
 
+> ⚠️ **SECURITY ADVISORY**
+>
+> On 6 December 2026 the Ethereum Foundation published a [security warning](https://blog.ethereum.org/2026/12/06/bn254-security-warning) stating that BN254 "should now be treated as insecure, including against classical, non-quantum attackers", and that applications using BN254 proofs on any chain "should re-examine their defence in depth".
+>
+> Sunspot's Groth16 proofs and the Solana verifier it deploys are built on BN254, so this applies to every circuit built with Sunspot.
+
 Sunspot was audited by [HashCloak](https://hashcloak.com) between April and September 2026. All findings have been resolved.
 
 - [Audit report](audits/2026_09_hashcloak_audit_report.pdf)
